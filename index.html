@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>𝑴𝒚 𝑴𝒂𝒓𝒚𝒐𝒎𝒊 ♡</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Cairo',sans-serif;color:#5b263d;background:linear-gradient(140deg,#fff7fa,#ffe4ee 55%,#fff8fb);min-height:100vh}
+    .wrap{width:min(900px,92%);margin:auto;padding:34px 0 55px}
+    .hero,.panel{background:#ffffffd9;border:1px solid #fff;box-shadow:0 14px 45px #a83c6420;border-radius:28px;padding:28px;margin:18px 0;text-align:center}
+    .heart{font-size:38px;animation:pulse 1.5s infinite}
+    h1{font-size:clamp(28px,6vw,48px);margin:8px 0;color:#b83265}
+    h2{color:#b83265;margin:0 0 16px;font-size:25px}
+    p{line-height:2;font-size:17px;margin:10px 0}
+    .apology{font-size:18px}
+    .counter{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px}
+    .unit{background:#fff0f5;border-radius:18px;padding:14px 5px}
+    .number{display:block;font-size:clamp(24px,5vw,38px);font-weight:800;color:#bd386b;direction:ltr}
+    .unit small{font-size:13px;color:#8a5269}
+    .photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .photo{margin:0;background:#fff5f8;padding:10px;border-radius:20px}
+    .photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block}
+    .photo figcaption{font-size:14px;line-height:1.8;padding:10px 3px 3px}
+    .under-photos{font-weight:700;color:#a52d5c;margin-top:20px}
+    .music button{border:0;border-radius:999px;background:#bd386b;color:white;font:700 16px 'Cairo';padding:12px 25px;cursor:pointer}
+    .music audio{width:100%;margin-top:16px}
+    .note{font-size:13px;color:#98677b}
+    footer{text-align:center;padding:20px;color:#a45b79}
+    @keyframes pulse{50%{transform:scale(1.16)}}
+    @media(max-width:650px){.photos{grid-template-columns:1fr}.photo img{aspect-ratio:16/10}.counter{grid-template-columns:repeat(2,1fr)}.hero,.panel{padding:22px 16px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="heart">♡</div>
+      <h1>𝑴𝒚 𝑴𝒂𝒓𝒚𝒐𝒎𝒊 ♡</h1>
+      <p>إلى أحلى وأغلى ماريومي في الدنيا 💗</p>
+    </section>
+
+    <section class="panel">
+      <h2>حقك عليا يا ماريومي ♡</h2>
+      <p class="apology">حقك عليا يا ماريومي مقدرش على زعلك وحقك عليا إني مرنيتش عليكي بس كنت نايم والله مكنتش أعرف ولا أقصد أخليكي تزعلي مني أنا معرفش إنك رايحة المدرسة عشان ممطرة حقك عليا يا ماريومي متزعليش مني.</p>
+      <div class="heart">🥺💗</div>
+    </section>
+
+    <section class="panel">
+      <h2>من يوم ما بقيتي في حياتي ♡</h2>
+      <p>وكل لحظة معاكي ليها مكانة خاصة عندي</p>
+      <div class="counter" aria-live="polite">
+        <div class="unit"><span class="number" id="days">0</span><small>يوم</small></div>
+        <div class="unit"><span class="number" id="hours">0</span><small>ساعة</small></div>
+        <div class="unit"><span class="number" id="minutes">0</span><small>دقيقة</small></div>
+        <div class="unit"><span class="number" id="seconds">0</span><small>ثانية</small></div>
+      </div>
+      <p class="note">العداد بيحسب من 3 أبريل 2026 الساعة 12:36 بعد منتصف الليل</p>
+    </section>
+
+    <section class="panel">
+      <h2>أحلى صور لأحلى ماريومي ♡</h2>
+      <div class="photos">
+        <figure class="photo">
+          <img src="photo1.webp" alt="الصورة الأولى">
+          <figcaption>ذكرى محفورة في قلبي ❤️</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="photo2.webp" alt="الصورة الثانية">
+          <figcaption>أحلى حرفين في الدنيا ♡</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="photo3.webp" alt="الصورة الثالثة">
+          <figcaption>كل حاجة حلوة بتفكرني بيكي 🥹</figcaption>
+        </figure>
+      </div>
+      <p class="under-photos">جايبلك صور لأحلى حرف بنسبالي، عشان صاحبته أحلى شخص في حياتي وشخصي المفضل.</p>
+    </section>
+
+    <section class="panel music">
+      <h2>الأغنية دي عشانك 🎶</h2>
+      <p>حقك عليا — توليت</p>
+      <button id="playBtn" type="button">▶ شغّلي الأغنية</button>
+      <audio id="song" controls loop preload="metadata">
+        <source src="song.mp3" type="audio/mpeg">
+        المتصفح لا يدعم تشغيل الصوت.
+      </audio>
+      <p class="note">لو الأغنية مشتغلتش تلقائي، اضغطي تشغيل من هنا؛ بعض المتصفحات بتمنع التشغيل التلقائي.</p>
+    </section>
+
+    <section class="hero">
+      <div class="heart">❤️</div>
+      <h2>بحبك يا ماريومي</h2>
+      <p>ومش عايز أشوف زعلك أبدًا، إنتي غالية عندي أكتر مما تتخيلي.</p>
+    </section>
+    <footer>𝑴𝒚 𝑴𝒂𝒓𝒚𝒐𝒎𝒊 ♡</footer>
+  </main>
+
+  <script>
+    // 3 April 2026, 00:36 in Egypt (UTC+02:00 on this date)
+    const start = new Date('2026-04-03T00:36:00+02:00').getTime();
+    const ids = ['days','hours','minutes','seconds'];
+    function updateCounter(){
+      let diff = Math.max(0, Date.now() - start);
+      const values = [
+        Math.floor(diff / 86400000),
+        Math.floor(diff / 3600000) % 24,
+        Math.floor(diff / 60000) % 60,
+        Math.floor(diff / 1000) % 60
+      ];
+      ids.forEach((id,i)=>document.getElementById(id).textContent=values[i]);
+    }
+    updateCounter();
+    setInterval(updateCounter,1000);
+
+    const song = document.getElementById('song');
+    const playBtn = document.getElementById('playBtn');
+    playBtn.addEventListener('click', async ()=>{
+      if(song.paused){try{await song.play();playBtn.textContent='❚❚ إيقاف مؤقت';}catch(e){}}
+      else{song.pause();playBtn.textContent='▶ شغّلي الأغنية';}
+    });
+    song.addEventListener('play',()=>playBtn.textContent='❚❚ إيقاف مؤقت');
+    song.addEventListener('pause',()=>playBtn.textContent='▶ شغّلي الأغنية');
+    window.addEventListener('load',()=>song.play().catch(()=>{}));
+  </script>
+</body>
+</html>
